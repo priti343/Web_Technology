@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <h1>Registration</h1>
+
+        <form id="registrationForm" novalidate>
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Minimum 5 characters"
+                    autocomplete="username"
+                    aria-describedby="usernameError"
+                    required
+                >
+                <small id="usernameError" class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Include a number and special character"
+                    autocomplete="new-password"
+                    aria-describedby="passwordError"
+                    required
+                >
+                <small id="passwordError" class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Re-enter your password"
+                    autocomplete="new-password"
+                    aria-describedby="confirmError"
+                    required
+                >
+                <small id="confirmError" class="error"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="age">Age</label>
+                <input
+                    type="number"
+                    id="age"
+                    min="18"
+                    max="60"
+                    step="1"
+                    placeholder="Between 18 and 60"
+                    aria-describedby="ageError"
+                    required
+                >
+                <small id="ageError" class="error"></small>
+            </div>
+
+            <button type="submit">Register</button>
+            <p id="successMessage" role="status"></p>
+        </form>
+    </main>
+</body>
+</html>
