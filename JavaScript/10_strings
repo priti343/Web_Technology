@@ -1,0 +1,11 @@
+const name = "Priti";
+console.log('My name is: ' + name);
+console.log(name.toUpperCase());
+console.log(name.toLowerCase());
+console.log(name.length);
+console.log(name[0]);
+console.log(" Priti ".trim());// remove space from both ends .
+console.log("I am Priti ".includes("priti"));
+console.log("Java,SQL,React".split(","));//Split text into an array
+console.log(["Java", "SQL", "React"].join(", ")); //join an array into text.
+console.log("JavaScript".slice(0, 4)); // Extract part of a string
